@@ -1,0 +1,209 @@
+{
+  "project_info": {
+    "project_number": "473954053393",
+    "firebase_url": "https://taugapp-ec80a-default-rtdb.firebaseio.com",
+    "project_id": "taugapp-ec80a",
+    "storage_bucket": "taugapp-ec80a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:2d8c3b3f2de2c7e53270b0",
+        "android_client_info": {
+          "package_name": "com.astrobharat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:6b2743e4788d05c23270b0",
+        "android_client_info": {
+          "package_name": "com.astrobharat.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:2a0020b3e22b10533270b0",
+        "android_client_info": {
+          "package_name": "com.astrobharat.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:532411fd216d42483270b0",
+        "android_client_info": {
+          "package_name": "com.kamdhenu.mark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:93654a16e2f75ec93270b0",
+        "android_client_info": {
+          "package_name": "com.matchify.datingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:bc77bae7c7bee43f3270b0",
+        "android_client_info": {
+          "package_name": "com.taugfood.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:b00ac53ef2d68e4f3270b0",
+        "android_client_info": {
+          "package_name": "in.taugfood.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:50ec9dbf124859873270b0",
+        "android_client_info": {
+          "package_name": "in.taugfood.restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954053393:android:0458dde2d94e8fd83270b0",
+        "android_client_info": {
+          "package_name": "in.taugfood.taugfoodrestaurantapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_phWuM3MBNWfNklldNFo5M6qVkmq7u64"
+        },
+        {
+          "current_key": "AIzaSyAKBIQ7zgDy-m9ehrVaYVvWPG2V2hR-Mzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
